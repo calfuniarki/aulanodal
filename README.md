@@ -1,6 +1,6 @@
 # Aula Nodal
 
-Aula Nodal** es un espacio de formación y recursos para docentes que integran tecnología con sentido pedagógico.
+**Aula Nodal** es un espacio de formación y recursos para docentes que integran tecnología con sentido pedagógico.
 
 Este repositorio contiene el sitio web oficial de Aula Nodal, donde se difunden cursos, materiales, recursos digitales y propuestas de formación para el aula.
 
@@ -50,3 +50,13 @@ En caso de migrar a un generador estático o framework, esta base puede integrar
 
 ```bash
 git clone https://github.com/calfuniarki/aulanodal.git
+
+```
+
+---
+
+## 📄 Licencia
+
+El **código** de este sitio (la estructura HTML, las hojas de estilo CSS y el JavaScript) se distribuye bajo la [licencia MIT](LICENSE).
+
+La licencia MIT **no** se aplica a los contenidos del proyecto: los textos del sitio y de los cursos, los materiales y PDF de `assets/recursos/`, las fotografías, el logo y el nombre "Aula Nodal". Salvo que se indique lo contrario, © 2026 Germán Burgos, todos los derechos reservados.
